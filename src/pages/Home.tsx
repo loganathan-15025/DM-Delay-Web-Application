@@ -1,9 +1,11 @@
-import MessageForm from "@/components/MessageForm"
+import MessageForm from "@/components/MessageForm";
+
 const Home = () => {
   return (
-        <div className="min-h-screen w-full bg-fuchsia-950 flex items-center justify-center p-6">
+    <div className="min-h-screen w-full bg-gradient-to-br from-purple-600 via-pink-500 to-red-400 flex items-center justify-center p-6">
+      <MessageForm />
+    </div>
+  );
+};
 
-     <MessageForm/> </div> )
-}
-
-export default Home
+export default Home;
